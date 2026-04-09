@@ -1,0 +1,54 @@
+site_name: JAATM Technical Documentation
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Frontend:
+      - Overview: frontend/overview.md
+      - Sequence: frontend/sequence.md
+  - Backend:
+      - Overview: backend/overview.md
+      - API:
+          - Login API: backend/api/login.md
+          - Account API: backend/api/account.md
+          - User API: backend/api/user.md
+  - Use Cases:
+      - Login: usecases/login-uc.md
+      - Logout: usecases/logout-uc.md
+      - Account Balance: usecases/account-balance-uc.md
+      - Account Details: usecases/account-details-uc.md
+      - Update Account Details: usecases/update-account-details-uc.md
+      - Transaction History: usecases/transaction-history-uc.md
+      - Cash Withdrawal: usecases/cash-withdrawal-uc.md
+      - Cash Deposit: usecases/cash-deposit-uc.md
+      - Cash Transfer: usecases/cash-transfer-uc.md
+  - Database: database.md
+  - Transaction Logging: transaction-log.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tabbed
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+
+extra_javascript:
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+  - js/mermaid-init.js
+
+extra:
+  mermaid:
+    initialize: true
